@@ -20,11 +20,3 @@ A lightweight Node.js CLI tool that generates a QR code image from a user-provid
    git clone [https://github.com/Umer-Sial/Qr-CodeGenerator.git](https://github.com/Umer-Sial/Qr-CodeGenerator.git)
    cd Qr-CodeGenerator
 
-   Qr-CodeGenerator/
-├── index.js          # Main application script
-├── nfcPortal-qr.png  # Sample generated QR code image
-├── package.json      # Project metadata and dependencies
-├── package-lock.json # Locked dependency versions
-├── README.md         # Project documentation
-├── URL.txt           # Saved input URL
-└── .gitignore        # Ignored files and folders (node_modules, .env)
